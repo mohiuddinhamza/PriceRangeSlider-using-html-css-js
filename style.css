@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css?family=Inconsolata");
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Inconsolata;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(45deg, #929292 , #C8C8C8 , #EEEEEE, #C0C0C0 , #2E2E2E);
+}
+.card {
+    height: 350px;
+    width: 40%;
+    border: 4px solid black;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px 2px rgb(29, 29, 29);
+}
+.card > .card_detail{
+    margin-top: 15px;
+    text-align: center;
+    
+}
+.card > .card_detail #syntax_1{
+    margin-top: 10px;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    background-color:#929292;
+    color:#2E2E2E;
+    
+}
+
+/* price Range*/
+.card > .range_1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px; 
+}
+.card > .range_1 > input{
+    height: 30px;
+    width: 40%;
+    text-align: center;
+    border-radius: 25px;
+    background-color:#EEEEEE;
+    margin-left: 10px;
+}
+
+.card > .range_2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px; 
+}
+.card > .range_2 > input{
+    height: 30px;
+    width: 40%;
+    text-align: center;
+    border-radius: 25px;
+    background-color:#EEEEEE;
+    margin-left: 10px;
+}
+.card > .range_input{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}

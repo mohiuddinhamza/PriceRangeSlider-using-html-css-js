@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Price Renge</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="card">
+        <!-- Card details-->
+        <div class="card_detail">
+            <h1 id="card_name">Price Range Slider</h1>
+            <p id="syntax_1">allows users to easily select a range  of values making interactions more intuitive and engaging</p>
+        </div>
+
+        <!-- Price Range-->
+         <div class="range_1">
+           <span>Maximun Price  </span>
+           <input type="number" id="max_price" placeholder="Enter Max Price" value="50000" > </div>
+
+           <div class="range_2">
+           <span>Minimun Price  </span>
+           <input type="number" id="min_price" placeholder="Enter Min Price" value="10000" >
+         </div>
+
+         <!-- Range input-->
+          <div class="range_input">
+            <input type="range" class="price_range_max" min="10000" max="50000" value="5000">
+            <input type="range" class="price_range_min" min="0" max="10000" value="5000">
+          </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
